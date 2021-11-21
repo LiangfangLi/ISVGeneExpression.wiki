@@ -174,7 +174,7 @@ Heterogeneity, Burt et al., 2020). You can visit
     `Python code to generate surrogate brain maps by using the BRAINSMASH
     software.`
 
-## **Step_9th\_ Visualization**
+## **Step_9th\_Visualization**
 
 1.  Step_1st_plot_histogram_forSpecificityAnalyses.m:
 
